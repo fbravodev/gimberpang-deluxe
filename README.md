@@ -138,3 +138,7 @@ Para empezar de cero: **Opciones → Borrar todos los datos**.
 - **Las teclas no responden:** haz clic una vez sobre la ventana del juego.
 
 El juego está probado en macOS. En Windows y Linux debería funcionar igual, pero no se ha probado.
+
+## Licencia
+
+[MIT](LICENSE): puedes usar, copiar y modificar el juego libremente, manteniendo el aviso de autoría.
